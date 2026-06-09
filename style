@@ -1,0 +1,151 @@
+/* Reset de Margens */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #2d3748;
+    background-color: #faf8f5; /* Off-white confortável para leitura */
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 60px 20px;
+}
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(135deg, #1a4332 0%, #0f291e 100%);
+    color: #ffffff;
+    text-align: center;
+    padding: 100px 0;
+}
+
+.badge {
+    background-color: #2f855a;
+    color: #e2f0d9;
+    padding: 6px 16px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.hero h1 {
+    font-size: 2.8rem;
+    margin: 25px 0;
+    color: #ffffff;
+    line-height: 1.2;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    color: #cbd5e0;
+    max-width: 800px;
+    margin: 0 auto 40px auto;
+}
+
+/* Botão de Conversão Principal */
+.btn-main {
+    display: inline-block;
+    background-color: #ecc94b; /* Amarelo ouro para contraste máximo */
+    color: #1a202c;
+    padding: 18px 40px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 6px;
+    box-shadow: 0 4px 15px rgba(236, 201, 75, 0.3);
+    transition: all 0.3s ease;
+}
+
+.btn-main:hover {
+    background-color: #d69e2e;
+    transform: translateY(-2px);
+}
+
+/* Cards de Benefícios */
+.beneficios h2 {
+    text-align: center;
+    color: #1a4332;
+    margin-bottom: 50px;
+    font-size: 2rem;
+}
+
+.grid-beneficios {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.card {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 8px;
+    border-left: 5px solid #38a169;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.card h3 {
+    color: #2f855a;
+    margin-bottom: 15px;
+}
+
+/* Formulário de Captura */
+.contato-section {
+    background-color: #edf2f7;
+    text-align: center;
+}
+
+#timer {
+    font-weight: bold;
+    color: #e53e3e; /* Vermelho para urgência */
+    margin-bottom: 25px;
+    font-size: 1.1rem;
+}
+
+#formAgro {
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+#formAgro input {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 15px;
+    border: 1px solid #cbd5e0;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+#formAgro button {
+    width: 100%;
+    background-color: #38a169;
+    color: white;
+    padding: 16px;
+    border: none;
+    font-size: 1.2rem;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+#formAgro button:hover {
+    background-color: #2f855a;
+}
+
+#mensagemSucesso {
+    background-color: #c6f6d5;
+    color: #22543d;
+    padding: 30px;
+    border-radius: 8px;
+    max-width: 500px;
+    margin: 0 auto;
+}
